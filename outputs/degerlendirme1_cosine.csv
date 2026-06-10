@@ -1,0 +1,17 @@
+﻿model,top5_document_ids,cosine_scores,ortalama_cosine
+word2vec_lemmatized_cbow_win4_dim300,"doc_2137, doc_1276, doc_1576, doc_1267, doc_1092","0.936, 0.934, 0.918, 0.914, 0.913",0.9229
+word2vec_stemmed_cbow_win4_dim300,"doc_1424, doc_1276, doc_2137, doc_1267, doc_1576","0.934, 0.931, 0.916, 0.908, 0.904",0.9186
+word2vec_stemmed_cbow_win2_dim300,"doc_1424, doc_1276, doc_2137, doc_1262, doc_1573","0.935, 0.921, 0.911, 0.904, 0.903",0.9147
+word2vec_lemmatized_cbow_win2_dim300,"doc_1276, doc_1424, doc_2137, doc_1576, doc_1267","0.927, 0.918, 0.914, 0.906, 0.898",0.9126
+word2vec_stemmed_cbow_win4_dim100,"doc_1276, doc_1424, doc_2137, doc_1262, doc_1267","0.931, 0.924, 0.910, 0.899, 0.897",0.9121
+word2vec_lemmatized_cbow_win4_dim100,"doc_2137, doc_1276, doc_1267, doc_1092, doc_1424","0.931, 0.925, 0.904, 0.902, 0.898",0.9119
+word2vec_stemmed_cbow_win2_dim100,"doc_1424, doc_1276, doc_2137, doc_1262, doc_1573","0.924, 0.917, 0.906, 0.905, 0.895",0.9096
+word2vec_lemmatized_cbow_win2_dim100,"doc_1276, doc_2137, doc_1424, doc_2140, doc_1267","0.922, 0.913, 0.911, 0.898, 0.893",0.9074
+word2vec_lemmatized_skipgram_win2_dim300,"doc_1276, doc_2140, doc_2137, doc_1424, doc_1418","0.912, 0.905, 0.905, 0.883, 0.882",0.8976
+word2vec_stemmed_skipgram_win2_dim300,"doc_1262, doc_1424, doc_1276, doc_1672, doc_2137","0.911, 0.904, 0.898, 0.887, 0.885",0.8969
+word2vec_stemmed_skipgram_win2_dim100,"doc_1262, doc_1424, doc_1276, doc_1672, doc_2140","0.914, 0.905, 0.892, 0.881, 0.880",0.8943
+word2vec_lemmatized_skipgram_win2_dim100,"doc_2137, doc_1276, doc_2140, doc_1424, doc_1418","0.902, 0.898, 0.892, 0.878, 0.871",0.8881
+word2vec_stemmed_skipgram_win4_dim100,"doc_1424, doc_1262, doc_1276, doc_1274, doc_1266","0.899, 0.896, 0.875, 0.874, 0.862",0.8812
+word2vec_stemmed_skipgram_win4_dim300,"doc_1424, doc_1262, doc_1276, doc_2154, doc_1274","0.893, 0.891, 0.880, 0.870, 0.869",0.8808
+word2vec_lemmatized_skipgram_win4_dim300,"doc_1276, doc_2137, doc_2140, doc_1424, doc_2154","0.903, 0.892, 0.869, 0.867, 0.864",0.8791
+word2vec_lemmatized_skipgram_win4_dim100,"doc_2137, doc_1276, doc_1424, doc_2154, doc_1418","0.894, 0.888, 0.865, 0.864, 0.856",0.8732

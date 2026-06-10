@@ -1,0 +1,81 @@
+﻿model,rank,document_id,cosine_score,question_id,question,similar_text
+word2vec_lemmatized_cbow_win2_dim100,1,doc_1276,0.9216,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_lemmatized_cbow_win2_dim100,2,doc_2137,0.9131,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_lemmatized_cbow_win2_dim100,3,doc_1424,0.9114,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_lemmatized_cbow_win2_dim100,4,doc_2140,0.8984,12.6,What is a queue?,"A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+word2vec_lemmatized_cbow_win2_dim100,5,doc_1267,0.8926,8.1,What is a stack?,a data structure that moves elements in last in first out
+word2vec_lemmatized_skipgram_win2_dim100,1,doc_2137,0.9017,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_lemmatized_skipgram_win2_dim100,2,doc_1276,0.8978,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_lemmatized_skipgram_win2_dim100,3,doc_2140,0.8921,12.6,What is a queue?,"A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+word2vec_lemmatized_skipgram_win2_dim100,4,doc_1424,0.8778,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_lemmatized_skipgram_win2_dim100,5,doc_1418,0.8714,9.1,What is a queue?,A data structure in c++ which is a collection of data that is kept in order.  First in first out.
+word2vec_lemmatized_cbow_win4_dim100,1,doc_2137,0.9311,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_lemmatized_cbow_win4_dim100,2,doc_1276,0.9247,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_lemmatized_cbow_win4_dim100,3,doc_1267,0.9037,8.1,What is a stack?,a data structure that moves elements in last in first out
+word2vec_lemmatized_cbow_win4_dim100,4,doc_1092,0.9022,7.1,What is a linked list?,a series of structures containing data items and a pointer that links the structure to the next structure.
+word2vec_lemmatized_cbow_win4_dim100,5,doc_1424,0.8977,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_lemmatized_skipgram_win4_dim100,1,doc_2137,0.8938,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_lemmatized_skipgram_win4_dim100,2,doc_1276,0.8877,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_lemmatized_skipgram_win4_dim100,3,doc_1424,0.8651,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_lemmatized_skipgram_win4_dim100,4,doc_2154,0.8636,12.6,What is a queue?,"A queue is a linear, first-in first-out data structure. Data must be accessed in the same order it was put into the queue, so only the oldest item in the queue is accessible at any time. Main functions defined are enqueue and dequeue."
+word2vec_lemmatized_skipgram_win4_dim100,5,doc_1418,0.8558,9.1,What is a queue?,A data structure in c++ which is a collection of data that is kept in order.  First in first out.
+word2vec_lemmatized_cbow_win2_dim300,1,doc_1276,0.9274,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_lemmatized_cbow_win2_dim300,2,doc_1424,0.9178,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_lemmatized_cbow_win2_dim300,3,doc_2137,0.9137,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_lemmatized_cbow_win2_dim300,4,doc_1576,0.9062,10.1,What is a tree?,A type of data structure in which each element is attached to one or more elements directly beneath it.
+word2vec_lemmatized_cbow_win2_dim300,5,doc_1267,0.8979,8.1,What is a stack?,a data structure that moves elements in last in first out
+word2vec_lemmatized_skipgram_win2_dim300,1,doc_1276,0.9124,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_lemmatized_skipgram_win2_dim300,2,doc_2140,0.9049,12.6,What is a queue?,"A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+word2vec_lemmatized_skipgram_win2_dim300,3,doc_2137,0.9048,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_lemmatized_skipgram_win2_dim300,4,doc_1424,0.8833,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_lemmatized_skipgram_win2_dim300,5,doc_1418,0.8825,9.1,What is a queue?,A data structure in c++ which is a collection of data that is kept in order.  First in first out.
+word2vec_lemmatized_cbow_win4_dim300,1,doc_2137,0.9359,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_lemmatized_cbow_win4_dim300,2,doc_1276,0.9337,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_lemmatized_cbow_win4_dim300,3,doc_1576,0.9181,10.1,What is a tree?,A type of data structure in which each element is attached to one or more elements directly beneath it.
+word2vec_lemmatized_cbow_win4_dim300,4,doc_1267,0.9141,8.1,What is a stack?,a data structure that moves elements in last in first out
+word2vec_lemmatized_cbow_win4_dim300,5,doc_1092,0.9126,7.1,What is a linked list?,a series of structures containing data items and a pointer that links the structure to the next structure.
+word2vec_lemmatized_skipgram_win4_dim300,1,doc_1276,0.9029,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_lemmatized_skipgram_win4_dim300,2,doc_2137,0.892,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_lemmatized_skipgram_win4_dim300,3,doc_2140,0.8691,12.6,What is a queue?,"A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+word2vec_lemmatized_skipgram_win4_dim300,4,doc_1424,0.8671,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_lemmatized_skipgram_win4_dim300,5,doc_2154,0.8641,12.6,What is a queue?,"A queue is a linear, first-in first-out data structure. Data must be accessed in the same order it was put into the queue, so only the oldest item in the queue is accessible at any time. Main functions defined are enqueue and dequeue."
+word2vec_stemmed_cbow_win2_dim100,1,doc_1424,0.9244,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_stemmed_cbow_win2_dim100,2,doc_1276,0.9165,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_stemmed_cbow_win2_dim100,3,doc_2137,0.9062,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_stemmed_cbow_win2_dim100,4,doc_1262,0.9053,8.1,What is a stack?,A data structure that stores data using LIFO.
+word2vec_stemmed_cbow_win2_dim100,5,doc_1573,0.8954,10.1,What is a tree?,"A nonlinear, two-dimensional data structure."
+word2vec_stemmed_skipgram_win2_dim100,1,doc_1262,0.9137,8.1,What is a stack?,A data structure that stores data using LIFO.
+word2vec_stemmed_skipgram_win2_dim100,2,doc_1424,0.905,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_stemmed_skipgram_win2_dim100,3,doc_1276,0.8917,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_stemmed_skipgram_win2_dim100,4,doc_1672,0.8809,10.5,What is a binary search tree?,"Binary search trees are a fundamental data structure used to construct more abstract data structures such as sets, multisets, and associative arrays."
+word2vec_stemmed_skipgram_win2_dim100,5,doc_2140,0.8804,12.6,What is a queue?,"A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+word2vec_stemmed_cbow_win4_dim100,1,doc_1276,0.9309,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_stemmed_cbow_win4_dim100,2,doc_1424,0.9237,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_stemmed_cbow_win4_dim100,3,doc_2137,0.9101,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_stemmed_cbow_win4_dim100,4,doc_1262,0.899,8.1,What is a stack?,A data structure that stores data using LIFO.
+word2vec_stemmed_cbow_win4_dim100,5,doc_1267,0.897,8.1,What is a stack?,a data structure that moves elements in last in first out
+word2vec_stemmed_skipgram_win4_dim100,1,doc_1424,0.8987,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_stemmed_skipgram_win4_dim100,2,doc_1262,0.8959,8.1,What is a stack?,A data structure that stores data using LIFO.
+word2vec_stemmed_skipgram_win4_dim100,3,doc_1276,0.875,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_stemmed_skipgram_win4_dim100,4,doc_1274,0.8743,8.1,What is a stack?,An abstract data type that stores a set of elements in a particular order.
+word2vec_stemmed_skipgram_win4_dim100,5,doc_1266,0.8622,8.1,What is a stack?,"a data type that stores a set of elements in a certain order, last in, first out."
+word2vec_stemmed_cbow_win2_dim300,1,doc_1424,0.9353,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_stemmed_cbow_win2_dim300,2,doc_1276,0.9207,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_stemmed_cbow_win2_dim300,3,doc_2137,0.9107,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_stemmed_cbow_win2_dim300,4,doc_1262,0.9038,8.1,What is a stack?,A data structure that stores data using LIFO.
+word2vec_stemmed_cbow_win2_dim300,5,doc_1573,0.903,10.1,What is a tree?,"A nonlinear, two-dimensional data structure."
+word2vec_stemmed_skipgram_win2_dim300,1,doc_1262,0.9107,8.1,What is a stack?,A data structure that stores data using LIFO.
+word2vec_stemmed_skipgram_win2_dim300,2,doc_1424,0.9035,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_stemmed_skipgram_win2_dim300,3,doc_1276,0.8981,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_stemmed_skipgram_win2_dim300,4,doc_1672,0.8869,10.5,What is a binary search tree?,"Binary search trees are a fundamental data structure used to construct more abstract data structures such as sets, multisets, and associative arrays."
+word2vec_stemmed_skipgram_win2_dim300,5,doc_2137,0.8852,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_stemmed_cbow_win4_dim300,1,doc_1424,0.9337,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_stemmed_cbow_win4_dim300,2,doc_1276,0.9312,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_stemmed_cbow_win4_dim300,3,doc_2137,0.9159,12.6,What is a queue?,"A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+word2vec_stemmed_cbow_win4_dim300,4,doc_1267,0.9084,8.1,What is a stack?,a data structure that moves elements in last in first out
+word2vec_stemmed_cbow_win4_dim300,5,doc_1576,0.904,10.1,What is a tree?,A type of data structure in which each element is attached to one or more elements directly beneath it.
+word2vec_stemmed_skipgram_win4_dim300,1,doc_1424,0.8935,9.1,What is a queue?,a queue is a data structure that stores elements in a First in First out order.
+word2vec_stemmed_skipgram_win4_dim300,2,doc_1262,0.8911,8.1,What is a stack?,A data structure that stores data using LIFO.
+word2vec_stemmed_skipgram_win4_dim300,3,doc_1276,0.8799,8.1,What is a stack?,"A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a ""Last in First Out"" structure."
+word2vec_stemmed_skipgram_win4_dim300,4,doc_2154,0.8702,12.6,What is a queue?,"A queue is a linear, first-in first-out data structure. Data must be accessed in the same order it was put into the queue, so only the oldest item in the queue is accessible at any time. Main functions defined are enqueue and dequeue."
+word2vec_stemmed_skipgram_win4_dim300,5,doc_1274,0.8694,8.1,What is a stack?,An abstract data type that stores a set of elements in a particular order.

@@ -1,0 +1,12 @@
+{
+  "raw_file_mb": 0.61,
+  "lem_file_mb": 1.27,
+  "stem_file_mb": 1.22,
+  "rows": 2273,
+  "raw_tokens": 100909,
+  "raw_unique": 2374,
+  "lem_tokens": 46090,
+  "lem_unique": 1613,
+  "stem_tokens": 46090,
+  "stem_unique": 1386
+}

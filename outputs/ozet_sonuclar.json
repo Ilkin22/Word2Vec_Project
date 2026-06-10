@@ -1,0 +1,900 @@
+{
+  "config": {
+    "seed": 42,
+    "min_count": 2,
+    "epochs": 20,
+    "top_k": 5,
+    "n_documents": 2240,
+    "n_train_sentences_lem": 6786,
+    "n_train_sentences_stem": 6786,
+    "vocab_sizes": {
+      "word2vec_lemmatized_cbow_win2_dim100": 987,
+      "word2vec_lemmatized_skipgram_win2_dim100": 987,
+      "word2vec_lemmatized_cbow_win4_dim100": 987,
+      "word2vec_lemmatized_skipgram_win4_dim100": 987,
+      "word2vec_lemmatized_cbow_win2_dim300": 987,
+      "word2vec_lemmatized_skipgram_win2_dim300": 987,
+      "word2vec_lemmatized_cbow_win4_dim300": 987,
+      "word2vec_lemmatized_skipgram_win4_dim300": 987,
+      "word2vec_stemmed_cbow_win2_dim100": 878,
+      "word2vec_stemmed_skipgram_win2_dim100": 878,
+      "word2vec_stemmed_cbow_win4_dim100": 878,
+      "word2vec_stemmed_skipgram_win4_dim100": 878,
+      "word2vec_stemmed_cbow_win2_dim300": 878,
+      "word2vec_stemmed_skipgram_win2_dim300": 878,
+      "word2vec_stemmed_cbow_win4_dim300": 878,
+      "word2vec_stemmed_skipgram_win4_dim300": 878
+    }
+  },
+  "query": {
+    "document_id": "doc_1256",
+    "question_id": "8.1",
+    "question": "What is a stack?",
+    "original_answer": "A data structure for storing items which are to be accessed in last-in first-out order that can be implemented in three ways.",
+    "content_lemmatized": "data structure stor item acces order implement way",
+    "content_stemmed": "data structur store item access order implement way"
+  },
+  "probe_word": "list",
+  "model_names": [
+    "word2vec_lemmatized_cbow_win2_dim100",
+    "word2vec_lemmatized_skipgram_win2_dim100",
+    "word2vec_lemmatized_cbow_win4_dim100",
+    "word2vec_lemmatized_skipgram_win4_dim100",
+    "word2vec_lemmatized_cbow_win2_dim300",
+    "word2vec_lemmatized_skipgram_win2_dim300",
+    "word2vec_lemmatized_cbow_win4_dim300",
+    "word2vec_lemmatized_skipgram_win4_dim300",
+    "word2vec_stemmed_cbow_win2_dim100",
+    "word2vec_stemmed_skipgram_win2_dim100",
+    "word2vec_stemmed_cbow_win4_dim100",
+    "word2vec_stemmed_skipgram_win4_dim100",
+    "word2vec_stemmed_cbow_win2_dim300",
+    "word2vec_stemmed_skipgram_win2_dim300",
+    "word2vec_stemmed_cbow_win4_dim300",
+    "word2vec_stemmed_skipgram_win4_dim300"
+  ],
+  "nearest_words": [
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim100",
+      "probe_word": "list",
+      "nearest_top5": "list' (0.753), tail (0.729), double (0.714), head (0.711), singly (0.693)",
+      "raw": "[[\"list'\", 0.7527999877929688], [\"tail\", 0.7289004325866699], [\"double\", 0.7143493294715881], [\"head\", 0.7105483412742615], [\"singly\", 0.6933854818344116]]"
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim100",
+      "probe_word": "list",
+      "nearest_top5": "link (0.694), list' (0.663), double (0.626), involv (0.618), doubly (0.616)",
+      "raw": "[[\"link\", 0.6935174465179443], [\"list'\", 0.662641704082489], [\"double\", 0.6257703304290771], [\"involv\", 0.6180588006973267], [\"doubly\", 0.6164017915725708]]"
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim100",
+      "probe_word": "list",
+      "nearest_top5": "head (0.759), tail (0.747), link (0.724), list' (0.721), double (0.705)",
+      "raw": "[[\"head\", 0.7587800025939941], [\"tail\", 0.7472370266914368], [\"link\", 0.7243915796279907], [\"list'\", 0.7207465767860413], [\"double\", 0.7050603628158569]]"
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim100",
+      "probe_word": "list",
+      "nearest_top5": "link (0.701), list' (0.638), disadvantage (0.627), direction (0.619), basic (0.611)",
+      "raw": "[[\"link\", 0.7008808255195618], [\"list'\", 0.6381705403327942], [\"disadvantage\", 0.6271169185638428], [\"direction\", 0.619128942489624], [\"basic\", 0.6112815141677856]]"
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim300",
+      "probe_word": "list",
+      "nearest_top5": "tail (0.742), list' (0.741), double (0.727), dequeue (0.725), head (0.702)",
+      "raw": "[[\"tail\", 0.7424658536911011], [\"list'\", 0.7406059503555298], [\"double\", 0.7267895936965942], [\"dequeue\", 0.7246474623680115], [\"head\", 0.7022239565849304]]"
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim300",
+      "probe_word": "list",
+      "nearest_top5": "link (0.686), list' (0.659), double (0.635), involv (0.619), singly (0.618)",
+      "raw": "[[\"link\", 0.6861628890037537], [\"list'\", 0.6588858366012573], [\"double\", 0.6347082853317261], [\"involv\", 0.6193771362304688], [\"singly\", 0.6176478862762451]]"
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim300",
+      "probe_word": "list",
+      "nearest_top5": "head (0.772), tail (0.765), link (0.745), dequeue (0.721), list' (0.721)",
+      "raw": "[[\"head\", 0.7719268202781677], [\"tail\", 0.764899492263794], [\"link\", 0.7454646825790405], [\"dequeue\", 0.7210569381713867], [\"list'\", 0.7209303975105286]]"
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim300",
+      "probe_word": "list",
+      "nearest_top5": "link (0.710), list' (0.644), direction (0.632), singly (0.619), disadvantage (0.618)",
+      "raw": "[[\"link\", 0.7098313570022583], [\"list'\", 0.6439496874809265], [\"direction\", 0.6318233013153076], [\"singly\", 0.6190556287765503], [\"disadvantage\", 0.6183669567108154]]"
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim100",
+      "probe_word": "list",
+      "nearest_top5": "list' (0.706), tail (0.692), doubli (0.660), head (0.659), dequeu (0.641)",
+      "raw": "[[\"list'\", 0.7061505913734436], [\"tail\", 0.6924830079078674], [\"doubli\", 0.65953528881073], [\"head\", 0.6590931415557861], [\"dequeu\", 0.640924334526062]]"
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim100",
+      "probe_word": "list",
+      "nearest_top5": "link (0.666), list' (0.652), substitut (0.629), primari (0.602), recent (0.598)",
+      "raw": "[[\"link\", 0.6657707095146179], [\"list'\", 0.6518400311470032], [\"substitut\", 0.6290608644485474], [\"primari\", 0.6015453338623047], [\"recent\", 0.5983783602714539]]"
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim100",
+      "probe_word": "list",
+      "nearest_top5": "head (0.744), tail (0.735), point (0.709), link (0.688), doubli (0.671)",
+      "raw": "[[\"head\", 0.7442337274551392], [\"tail\", 0.7350037693977356], [\"point\", 0.70895916223526], [\"link\", 0.6876153945922852], [\"doubli\", 0.6714000105857849]]"
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim100",
+      "probe_word": "list",
+      "nearest_top5": "link (0.706), substitut (0.611), forward (0.608), disadvantag (0.602), adjac (0.599)",
+      "raw": "[[\"link\", 0.7062519192695618], [\"substitut\", 0.6105024814605713], [\"forward\", 0.6083771586418152], [\"disadvantag\", 0.6024349331855774], [\"adjac\", 0.5988600254058838]]"
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim300",
+      "probe_word": "list",
+      "nearest_top5": "list' (0.729), tail (0.702), doubli (0.690), head (0.683), basic (0.665)",
+      "raw": "[[\"list'\", 0.7288598418235779], [\"tail\", 0.702051043510437], [\"doubli\", 0.6902252435684204], [\"head\", 0.6829980611801147], [\"basic\", 0.6648247241973877]]"
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim300",
+      "probe_word": "list",
+      "nearest_top5": "list' (0.662), link (0.648), substitut (0.631), recent (0.610), forward (0.602)",
+      "raw": "[[\"list'\", 0.6624058485031128], [\"link\", 0.6477580070495605], [\"substitut\", 0.63131183385849], [\"recent\", 0.6101894974708557], [\"forward\", 0.60164475440979]]"
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim300",
+      "probe_word": "list",
+      "nearest_top5": "head (0.771), tail (0.753), point (0.733), link (0.714), doubli (0.705)",
+      "raw": "[[\"head\", 0.7706899642944336], [\"tail\", 0.7530936598777771], [\"point\", 0.7330999374389648], [\"link\", 0.7143762707710266], [\"doubli\", 0.704676628112793]]"
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim300",
+      "probe_word": "list",
+      "nearest_top5": "link (0.689), forward (0.602), substitut (0.598), list' (0.596), disadvantag (0.590)",
+      "raw": "[[\"link\", 0.6886585354804993], [\"forward\", 0.6021431684494019], [\"substitut\", 0.5977951288223267], [\"list'\", 0.5962930917739868], [\"disadvantag\", 0.5895810127258301]]"
+    }
+  ],
+  "per_model_top5": {
+    "word2vec_lemmatized_cbow_win2_dim100": [
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9215776324272156,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9130823016166687,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.911432147026062,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_2140",
+        "cosine": 0.8983653783798218,
+        "question_id": "12.6",
+        "text": "A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+      },
+      {
+        "document_id": "doc_1267",
+        "cosine": 0.8926190137863159,
+        "question_id": "8.1",
+        "text": "a data structure that moves elements in last in first out"
+      }
+    ],
+    "word2vec_lemmatized_skipgram_win2_dim100": [
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9017210006713867,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.8977857828140259,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_2140",
+        "cosine": 0.8920559883117676,
+        "question_id": "12.6",
+        "text": "A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.8777650594711304,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1418",
+        "cosine": 0.871357262134552,
+        "question_id": "9.1",
+        "text": "A data structure in c++ which is a collection of data that is kept in order.  First in first out."
+      }
+    ],
+    "word2vec_lemmatized_cbow_win4_dim100": [
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9311168193817139,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9246834516525269,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_1267",
+        "cosine": 0.9036592841148376,
+        "question_id": "8.1",
+        "text": "a data structure that moves elements in last in first out"
+      },
+      {
+        "document_id": "doc_1092",
+        "cosine": 0.9021874070167542,
+        "question_id": "7.1",
+        "text": "a series of structures containing data items and a pointer that links the structure to the next structure."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.8976568579673767,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      }
+    ],
+    "word2vec_lemmatized_skipgram_win4_dim100": [
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.8937825560569763,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.8877042531967163,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.8651419878005981,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_2154",
+        "cosine": 0.8636123538017273,
+        "question_id": "12.6",
+        "text": "A queue is a linear, first-in first-out data structure. Data must be accessed in the same order it was put into the queue, so only the oldest item in the queue is accessible at any time. Main functions defined are enqueue and dequeue."
+      },
+      {
+        "document_id": "doc_1418",
+        "cosine": 0.8558371067047119,
+        "question_id": "9.1",
+        "text": "A data structure in c++ which is a collection of data that is kept in order.  First in first out."
+      }
+    ],
+    "word2vec_lemmatized_cbow_win2_dim300": [
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9273629188537598,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.9178229570388794,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9137110710144043,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1576",
+        "cosine": 0.9062169194221497,
+        "question_id": "10.1",
+        "text": "A type of data structure in which each element is attached to one or more elements directly beneath it."
+      },
+      {
+        "document_id": "doc_1267",
+        "cosine": 0.8979471325874329,
+        "question_id": "8.1",
+        "text": "a data structure that moves elements in last in first out"
+      }
+    ],
+    "word2vec_lemmatized_skipgram_win2_dim300": [
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9123672246932983,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_2140",
+        "cosine": 0.9049449563026428,
+        "question_id": "12.6",
+        "text": "A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9047509431838989,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.8832678198814392,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1418",
+        "cosine": 0.8824717998504639,
+        "question_id": "9.1",
+        "text": "A data structure in c++ which is a collection of data that is kept in order.  First in first out."
+      }
+    ],
+    "word2vec_lemmatized_cbow_win4_dim300": [
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9358835816383362,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9337297677993774,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_1576",
+        "cosine": 0.9180566072463989,
+        "question_id": "10.1",
+        "text": "A type of data structure in which each element is attached to one or more elements directly beneath it."
+      },
+      {
+        "document_id": "doc_1267",
+        "cosine": 0.9140633344650269,
+        "question_id": "8.1",
+        "text": "a data structure that moves elements in last in first out"
+      },
+      {
+        "document_id": "doc_1092",
+        "cosine": 0.9126476049423218,
+        "question_id": "7.1",
+        "text": "a series of structures containing data items and a pointer that links the structure to the next structure."
+      }
+    ],
+    "word2vec_lemmatized_skipgram_win4_dim300": [
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9028924107551575,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.8920466899871826,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_2140",
+        "cosine": 0.8690844774246216,
+        "question_id": "12.6",
+        "text": "A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.8671442866325378,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_2154",
+        "cosine": 0.8641151189804077,
+        "question_id": "12.6",
+        "text": "A queue is a linear, first-in first-out data structure. Data must be accessed in the same order it was put into the queue, so only the oldest item in the queue is accessible at any time. Main functions defined are enqueue and dequeue."
+      }
+    ],
+    "word2vec_stemmed_cbow_win2_dim100": [
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.9243625402450562,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.91652512550354,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9062319993972778,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1262",
+        "cosine": 0.9053481221199036,
+        "question_id": "8.1",
+        "text": "A data structure that stores data using LIFO."
+      },
+      {
+        "document_id": "doc_1573",
+        "cosine": 0.8954400420188904,
+        "question_id": "10.1",
+        "text": "A nonlinear, two-dimensional data structure."
+      }
+    ],
+    "word2vec_stemmed_skipgram_win2_dim100": [
+      {
+        "document_id": "doc_1262",
+        "cosine": 0.91368567943573,
+        "question_id": "8.1",
+        "text": "A data structure that stores data using LIFO."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.9049689769744873,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.8916652202606201,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_1672",
+        "cosine": 0.8808591365814209,
+        "question_id": "10.5",
+        "text": "Binary search trees are a fundamental data structure used to construct more abstract data structures such as sets, multisets, and associative arrays."
+      },
+      {
+        "document_id": "doc_2140",
+        "cosine": 0.8804219365119934,
+        "question_id": "12.6",
+        "text": "A queue is a data structure that inserts data into a FIFO configuration, that is, data input to the structure is always at it's end, and data taken is always from the beginning."
+      }
+    ],
+    "word2vec_stemmed_cbow_win4_dim100": [
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9309423565864563,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.9236752986907959,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9100834727287292,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1262",
+        "cosine": 0.8990141153335571,
+        "question_id": "8.1",
+        "text": "A data structure that stores data using LIFO."
+      },
+      {
+        "document_id": "doc_1267",
+        "cosine": 0.8970187902450562,
+        "question_id": "8.1",
+        "text": "a data structure that moves elements in last in first out"
+      }
+    ],
+    "word2vec_stemmed_skipgram_win4_dim100": [
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.8987047672271729,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1262",
+        "cosine": 0.8958596587181091,
+        "question_id": "8.1",
+        "text": "A data structure that stores data using LIFO."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.8750195503234863,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_1274",
+        "cosine": 0.8743392825126648,
+        "question_id": "8.1",
+        "text": "An abstract data type that stores a set of elements in a particular order."
+      },
+      {
+        "document_id": "doc_1266",
+        "cosine": 0.8621922731399536,
+        "question_id": "8.1",
+        "text": "a data type that stores a set of elements in a certain order, last in, first out."
+      }
+    ],
+    "word2vec_stemmed_cbow_win2_dim300": [
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.9352648258209229,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9207403659820557,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9107210636138916,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1262",
+        "cosine": 0.9038448333740234,
+        "question_id": "8.1",
+        "text": "A data structure that stores data using LIFO."
+      },
+      {
+        "document_id": "doc_1573",
+        "cosine": 0.9030401706695557,
+        "question_id": "10.1",
+        "text": "A nonlinear, two-dimensional data structure."
+      }
+    ],
+    "word2vec_stemmed_skipgram_win2_dim300": [
+      {
+        "document_id": "doc_1262",
+        "cosine": 0.9106881618499756,
+        "question_id": "8.1",
+        "text": "A data structure that stores data using LIFO."
+      },
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.9035052061080933,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.8981471061706543,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_1672",
+        "cosine": 0.8869283199310303,
+        "question_id": "10.5",
+        "text": "Binary search trees are a fundamental data structure used to construct more abstract data structures such as sets, multisets, and associative arrays."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.8852248191833496,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      }
+    ],
+    "word2vec_stemmed_cbow_win4_dim300": [
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.9336764216423035,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.9311865568161011,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_2137",
+        "cosine": 0.9159455299377441,
+        "question_id": "12.6",
+        "text": "A data structure that implements first in, first out. The element that has been there the longest is the first to get served."
+      },
+      {
+        "document_id": "doc_1267",
+        "cosine": 0.9083815217018127,
+        "question_id": "8.1",
+        "text": "a data structure that moves elements in last in first out"
+      },
+      {
+        "document_id": "doc_1576",
+        "cosine": 0.9039551019668579,
+        "question_id": "10.1",
+        "text": "A type of data structure in which each element is attached to one or more elements directly beneath it."
+      }
+    ],
+    "word2vec_stemmed_skipgram_win4_dim300": [
+      {
+        "document_id": "doc_1424",
+        "cosine": 0.8934866189956665,
+        "question_id": "9.1",
+        "text": "a queue is a data structure that stores elements in a First in First out order."
+      },
+      {
+        "document_id": "doc_1262",
+        "cosine": 0.8910914659500122,
+        "question_id": "8.1",
+        "text": "A data structure that stores data using LIFO."
+      },
+      {
+        "document_id": "doc_1276",
+        "cosine": 0.8798807859420776,
+        "question_id": "8.1",
+        "text": "A stack is a data structure that allows data members to be added or removed one at a time, and in order. They are a \"Last in First Out\" structure."
+      },
+      {
+        "document_id": "doc_2154",
+        "cosine": 0.870205283164978,
+        "question_id": "12.6",
+        "text": "A queue is a linear, first-in first-out data structure. Data must be accessed in the same order it was put into the queue, so only the oldest item in the queue is accessible at any time. Main functions defined are enqueue and dequeue."
+      },
+      {
+        "document_id": "doc_1274",
+        "cosine": 0.8694349527359009,
+        "question_id": "8.1",
+        "text": "An abstract data type that stores a set of elements in a particular order."
+      }
+    ]
+  },
+  "cosine_eval": [
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim300",
+      "top5_document_ids": "doc_2137, doc_1276, doc_1576, doc_1267, doc_1092",
+      "cosine_scores": "0.936, 0.934, 0.918, 0.914, 0.913",
+      "ortalama_cosine": 0.9229
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim300",
+      "top5_document_ids": "doc_1424, doc_1276, doc_2137, doc_1267, doc_1576",
+      "cosine_scores": "0.934, 0.931, 0.916, 0.908, 0.904",
+      "ortalama_cosine": 0.9186
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim300",
+      "top5_document_ids": "doc_1424, doc_1276, doc_2137, doc_1262, doc_1573",
+      "cosine_scores": "0.935, 0.921, 0.911, 0.904, 0.903",
+      "ortalama_cosine": 0.9147
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim300",
+      "top5_document_ids": "doc_1276, doc_1424, doc_2137, doc_1576, doc_1267",
+      "cosine_scores": "0.927, 0.918, 0.914, 0.906, 0.898",
+      "ortalama_cosine": 0.9126
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim100",
+      "top5_document_ids": "doc_1276, doc_1424, doc_2137, doc_1262, doc_1267",
+      "cosine_scores": "0.931, 0.924, 0.910, 0.899, 0.897",
+      "ortalama_cosine": 0.9121
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim100",
+      "top5_document_ids": "doc_2137, doc_1276, doc_1267, doc_1092, doc_1424",
+      "cosine_scores": "0.931, 0.925, 0.904, 0.902, 0.898",
+      "ortalama_cosine": 0.9119
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim100",
+      "top5_document_ids": "doc_1424, doc_1276, doc_2137, doc_1262, doc_1573",
+      "cosine_scores": "0.924, 0.917, 0.906, 0.905, 0.895",
+      "ortalama_cosine": 0.9096
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim100",
+      "top5_document_ids": "doc_1276, doc_2137, doc_1424, doc_2140, doc_1267",
+      "cosine_scores": "0.922, 0.913, 0.911, 0.898, 0.893",
+      "ortalama_cosine": 0.9074
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim300",
+      "top5_document_ids": "doc_1276, doc_2140, doc_2137, doc_1424, doc_1418",
+      "cosine_scores": "0.912, 0.905, 0.905, 0.883, 0.882",
+      "ortalama_cosine": 0.8976
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim300",
+      "top5_document_ids": "doc_1262, doc_1424, doc_1276, doc_1672, doc_2137",
+      "cosine_scores": "0.911, 0.904, 0.898, 0.887, 0.885",
+      "ortalama_cosine": 0.8969
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim100",
+      "top5_document_ids": "doc_1262, doc_1424, doc_1276, doc_1672, doc_2140",
+      "cosine_scores": "0.914, 0.905, 0.892, 0.881, 0.880",
+      "ortalama_cosine": 0.8943
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim100",
+      "top5_document_ids": "doc_2137, doc_1276, doc_2140, doc_1424, doc_1418",
+      "cosine_scores": "0.902, 0.898, 0.892, 0.878, 0.871",
+      "ortalama_cosine": 0.8881
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim100",
+      "top5_document_ids": "doc_1424, doc_1262, doc_1276, doc_1274, doc_1266",
+      "cosine_scores": "0.899, 0.896, 0.875, 0.874, 0.862",
+      "ortalama_cosine": 0.8812
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim300",
+      "top5_document_ids": "doc_1424, doc_1262, doc_1276, doc_2154, doc_1274",
+      "cosine_scores": "0.893, 0.891, 0.880, 0.870, 0.869",
+      "ortalama_cosine": 0.8808
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim300",
+      "top5_document_ids": "doc_1276, doc_2137, doc_2140, doc_1424, doc_2154",
+      "cosine_scores": "0.903, 0.892, 0.869, 0.867, 0.864",
+      "ortalama_cosine": 0.8791
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim100",
+      "top5_document_ids": "doc_2137, doc_1276, doc_1424, doc_2154, doc_1418",
+      "cosine_scores": "0.894, 0.888, 0.865, 0.864, 0.856",
+      "ortalama_cosine": 0.8732
+    }
+  ],
+  "subjective_eval": [
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim100",
+      "anlamsal_puanlar": "4, 5, 5, 5, 5",
+      "ortalama_anlamsal": 4.8
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim100",
+      "anlamsal_puanlar": "5, 4, 4, 5, 5",
+      "ortalama_anlamsal": 4.6
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win4_dim300",
+      "anlamsal_puanlar": "4, 5, 5, 4, 5",
+      "ortalama_anlamsal": 4.6
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim100",
+      "anlamsal_puanlar": "5, 4, 4, 4, 5",
+      "ortalama_anlamsal": 4.4
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win2_dim300",
+      "anlamsal_puanlar": "5, 4, 4, 3, 5",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim100",
+      "anlamsal_puanlar": "4, 5, 4, 4, 4",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim100",
+      "anlamsal_puanlar": "4, 5, 5, 3, 4",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim100",
+      "anlamsal_puanlar": "4, 5, 4, 4, 4",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim100",
+      "anlamsal_puanlar": "4, 5, 4, 5, 3",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win4_dim300",
+      "anlamsal_puanlar": "5, 4, 4, 4, 4",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_lemmatized_skipgram_win2_dim300",
+      "anlamsal_puanlar": "5, 4, 4, 4, 4",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim100",
+      "anlamsal_puanlar": "5, 4, 5, 3, 4",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_stemmed_skipgram_win2_dim300",
+      "anlamsal_puanlar": "5, 4, 5, 3, 4",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win2_dim300",
+      "anlamsal_puanlar": "4, 5, 4, 5, 3",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_stemmed_cbow_win4_dim300",
+      "anlamsal_puanlar": "4, 5, 4, 5, 3",
+      "ortalama_anlamsal": 4.2
+    },
+    {
+      "model": "word2vec_lemmatized_cbow_win4_dim300",
+      "anlamsal_puanlar": "4, 5, 3, 5, 3",
+      "ortalama_anlamsal": 4.0
+    }
+  ],
+  "jaccard_top_pairs": [
+    {
+      "model_a": "word2vec_lemmatized_skipgram_win2_dim100",
+      "model_b": "word2vec_lemmatized_skipgram_win2_dim300",
+      "jaccard": 1.0
+    },
+    {
+      "model_a": "word2vec_lemmatized_cbow_win2_dim300",
+      "model_b": "word2vec_stemmed_cbow_win4_dim300",
+      "jaccard": 1.0
+    },
+    {
+      "model_a": "word2vec_stemmed_cbow_win2_dim100",
+      "model_b": "word2vec_stemmed_cbow_win2_dim300",
+      "jaccard": 1.0
+    },
+    {
+      "model_a": "word2vec_lemmatized_cbow_win2_dim100",
+      "model_b": "word2vec_lemmatized_skipgram_win2_dim100",
+      "jaccard": 0.667
+    },
+    {
+      "model_a": "word2vec_lemmatized_cbow_win2_dim100",
+      "model_b": "word2vec_lemmatized_cbow_win4_dim100",
+      "jaccard": 0.667
+    },
+    {
+      "model_a": "word2vec_lemmatized_cbow_win2_dim100",
+      "model_b": "word2vec_lemmatized_cbow_win2_dim300",
+      "jaccard": 0.667
+    },
+    {
+      "model_a": "word2vec_lemmatized_cbow_win2_dim100",
+      "model_b": "word2vec_lemmatized_skipgram_win2_dim300",
+      "jaccard": 0.667
+    },
+    {
+      "model_a": "word2vec_lemmatized_cbow_win2_dim100",
+      "model_b": "word2vec_lemmatized_skipgram_win4_dim300",
+      "jaccard": 0.667
+    },
+    {
+      "model_a": "word2vec_lemmatized_cbow_win2_dim100",
+      "model_b": "word2vec_stemmed_cbow_win4_dim100",
+      "jaccard": 0.667
+    },
+    {
+      "model_a": "word2vec_lemmatized_cbow_win2_dim100",
+      "model_b": "word2vec_stemmed_cbow_win4_dim300",
+      "jaccard": 0.667
+    }
+  ]
+}

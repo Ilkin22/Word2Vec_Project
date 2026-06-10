@@ -1,0 +1,17 @@
+﻿model,anlamsal_puanlar,ortalama_anlamsal
+word2vec_stemmed_skipgram_win4_dim100,"4, 5, 5, 5, 5",4.8
+word2vec_stemmed_cbow_win4_dim100,"5, 4, 4, 5, 5",4.6
+word2vec_stemmed_skipgram_win4_dim300,"4, 5, 5, 4, 5",4.6
+word2vec_lemmatized_cbow_win2_dim100,"5, 4, 4, 4, 5",4.4
+word2vec_lemmatized_cbow_win2_dim300,"5, 4, 4, 3, 5",4.2
+word2vec_lemmatized_skipgram_win2_dim100,"4, 5, 4, 4, 4",4.2
+word2vec_lemmatized_cbow_win4_dim100,"4, 5, 5, 3, 4",4.2
+word2vec_lemmatized_skipgram_win4_dim100,"4, 5, 4, 4, 4",4.2
+word2vec_stemmed_cbow_win2_dim100,"4, 5, 4, 5, 3",4.2
+word2vec_lemmatized_skipgram_win4_dim300,"5, 4, 4, 4, 4",4.2
+word2vec_lemmatized_skipgram_win2_dim300,"5, 4, 4, 4, 4",4.2
+word2vec_stemmed_skipgram_win2_dim100,"5, 4, 5, 3, 4",4.2
+word2vec_stemmed_skipgram_win2_dim300,"5, 4, 5, 3, 4",4.2
+word2vec_stemmed_cbow_win2_dim300,"4, 5, 4, 5, 3",4.2
+word2vec_stemmed_cbow_win4_dim300,"4, 5, 4, 5, 3",4.2
+word2vec_lemmatized_cbow_win4_dim300,"4, 5, 3, 5, 3",4.0
